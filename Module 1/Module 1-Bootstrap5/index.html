@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Bootstrap Exercises</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+body{
+    background:#f4f8ff;
+    font-family:Arial,sans-serif;
+}
+
+h1{
+    color:#0d6efd;
+}
+
+h2{
+    background:linear-gradient(90deg,#0d6efd,#6610f2);
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.15);
+    margin-bottom:15px;
+}
+
+.card{
+    border:none;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn{
+    margin:3px;
+}
+
+hr{
+    border:2px solid #0d6efd;
+    opacity:1;
+}
+
+</style>
+
+</head>
+
+<body class="container my-4">
+
+<div class="text-center mb-5">
+
+<h1 class="display-4 fw-bold">
+Bootstrap Exercises
+</h1>
+
+
+</div>
+
+<!-- Exercise 1 -->
+
+<h2>1. Setting Up Bootstrap 5</h2>
+
+<div class="alert alert-success shadow">
+Bootstrap 5 CDN Connected Successfully
+</div>
+
+<hr>
+
+<!-- Exercise 2 -->
+
+<h2>2. Bootstrap Structure and Files</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="box bg-primary text-white">
+CSS Folder
+<br>
+Styling Files
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="box bg-success text-white">
+JS Folder
+<br>
+Interactive Components
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="box bg-warning">
+Icons Folder
+<br>
+Bootstrap Icons
+</div>
+</div>
+
+</div>
+
+<hr>
+
+<!-- Exercise 3 -->
+
+<h2>3. Responsive Grid Layout</h2>
+
+<div class="row">
+
+<div class="col-12 col-md-6 col-lg-4">
+<div class="box bg-info text-white">
+Column 1
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+<div class="box bg-secondary text-white">
+Column 2
+</div>
+</div>
+
+<div class="col-12 col-md-12 col-lg-4">
+<div class="box bg-dark text-white">
+Column 3
+</div>
+</div>
+
+</div>
+
+<hr>
+
+<!-- Exercise 4 -->
+
+<h2>4. Column Layouts</h2>
+
+<div class="row mb-4">
+
+<div class="col-md-3">
+<div class="box bg-primary text-white">
+Sidebar
+</div>
+</div>
+
+<div class="col-md-9">
+<div class="box bg-info text-white">
+Main Content Area
+</div>
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="col-sm-3">
+<div class="box bg-danger text-white">1</div>
+</div>
+
+<div class="col-sm-3">
+<div class="box bg-success text-white">2</div>
+</div>
+
+<div class="col-sm-3">
+<div class="box bg-warning">3</div>
+</div>
+
+<div class="col-sm-3">
+<div class="box bg-primary text-white">4</div>
+</div>
+
+</div>
+
+<hr>
+
+<!-- Exercise 5 -->
+
+<h2>5. Alignment and Reordering</h2>
+
+<div class="row justify-content-center align-items-center bg-light rounded mb-4"
+style="height:150px;">
+
+<div class="col-4">
+
+<div class="box bg-success text-white">
+Centered Box
+</div>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-6 order-md-2">
+<div class="box bg-warning">
+Order 2 on Desktop
+</div>
+</div>
+
+<div class="col-md-6 order-md-1">
+<div class="box bg-info text-white">
+Order 1 on Desktop
+</div>
+</div>
+
+</div>
+
+<hr>
+
+<!-- Exercise 6 -->
+
+<h2>6. Responsive Flexbox Utilities</h2>
+
+<div class="d-flex flex-column flex-md-row gap-2 mb-4">
+
+<button class="btn btn-primary"
+onclick="alert('Home Page Opened')">
+Home
+</button>
+
+<button class="btn btn-success"
+onclick="alert('About Section Opened')">
+About
+</button>
+
+<button class="btn btn-danger"
+onclick="alert('Contact Section Opened')">
+Contact
+</button>
+
+</div>
+
+<div class="card bg-warning">
+
+<div class="card-body d-flex justify-content-between align-items-center">
+
+<h5>Product Card</h5>
+
+<button class="btn btn-dark"
+onclick="alert('Product Added Successfully!')">
+Buy
+</button>
+
+</div>
+
+</div>
+
+<hr>
+
+<!-- Exercise 7 -->
+
+<h2>7. Typography</h2>
+
+<h1 class="display-1 text-primary">
+Display Heading
+</h1>
+
+<p class="lead">
+This is lead paragraph text.
+</p>
+
+<p class="text-muted">
+Muted text example.
+</p>
+
+<p class="fw-bold">
+Bold Text
+</p>
+
+<p class="text-uppercase text-danger">
+uppercase text
+</p>
+
+<p class="text-lowercase text-success">
+LOWERCASE TEXT
+</p>
+
+<p class="text-capitalize text-primary">
+capitalize every word
+</p>
+
+<hr>
+
+<!-- Exercise 8 -->
+
+<h2>8. Forms</h2>
+
+<form>
+
+<div class="mb-3">
+<input type="text"
+class="form-control"
+placeholder="Full Name">
+</div>
+
+<div class="input-group mb-3">
+<span class="input-group-text">@</span>
+<input type="email"
+class="form-control"
+placeholder="Email">
+</div>
+
+<div class="form-check mb-3">
+<input type="checkbox"
+class="form-check-input">
+
+<label class="form-check-label">
+Accept Terms
+</label>
+</div>
+
+<button type="button"
+class="btn btn-primary"
+onclick="alert('Registration Successful!')">
+Register
+</button>
+
+</form>
+
+<hr>
+
+<!-- Exercise 9 -->
+
+<h2>9. Buttons</h2>
+
+<button class="btn btn-primary" onclick="alert('Primary Clicked')">Primary</button>
+
+<button class="btn btn-secondary" onclick="alert('Secondary Clicked')">Secondary</button>
+
+<button class="btn btn-success" onclick="alert('Success Clicked')">Success</button>
+
+<button class="btn btn-danger" onclick="alert('Danger Clicked')">Danger</button>
+
+<button class="btn btn-warning" onclick="alert('Warning Clicked')">Warning</button>
+
+<button class="btn btn-info" onclick="alert('Info Clicked')">Info</button>
+
+<button class="btn btn-dark" onclick="alert('Dark Clicked')">Dark</button>
+
+<br><br>
+
+<div class="btn-group">
+
+<button class="btn btn-primary">Left</button>
+
+<button class="btn btn-primary">Middle</button>
+
+<button class="btn btn-primary">Right</button>
+
+</div>
+
+<hr>
+
+<!-- Exercise 10 -->
+
+<h2>10. Navbars and Navigation</h2>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark rounded mb-4">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+MyLogo
+</a>
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active" href="#">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">
+About
+</a>
+</li>
+
+</ul>
+
+<form class="d-flex">
+
+<input class="form-control me-2"
+placeholder="Search">
+
+<button type="button"
+class="btn btn-outline-light"
+onclick="alert('Search Button Clicked')">
+Search
+</button>
+
+</form>
+
+</div>
+
+</nav>
+
+<ul class="nav nav-tabs mb-3">
+
+<li class="nav-item">
+<a class="nav-link active">
+Tab 1
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link">
+Tab 2
+</a>
+</li>
+
+</ul>
+
+<ul class="nav nav-pills">
+
+<li class="nav-item">
+<a class="nav-link active">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link">
+Profile
+</a>
+</li>
+
+</ul>
+<!-- Exercise 11 -->
+
+<hr>
+
+<h2>11. Cards and Media Objects</h2>
+
+<div class="card text-center border-primary mb-4" style="width:18rem;">
+
+    <img src="images/webprofile.avif"
+     class="card-img-top"
+     alt="Profile Image"
+     style="height:250px; object-fit:cover;">
+
+    <div class="card-body">
+
+        <h5 class="card-title text-primary">
+            Emily Johnson
+        </h5>
+
+        <p class="card-text">
+            Web Developer
+        </p>
+
+        <button class="btn btn-primary"
+        onclick="alert('Profile Viewed')">
+        View Profile
+        </button>
+
+    </div>
+
+</div>
+
+<div class="d-flex align-items-start">
+
+    <img src="images/profileimage.webp"
+     class="me-3 rounded shadow"
+     alt="Media Image"
+     width="100"
+     height="100">
+
+    <div>
+
+        <h5 class="text-success">
+            Media Object
+        </h5>
+
+        <p>
+            Sample media content aligned beside image.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- Exercise 12 -->
+
+<hr>
+
+<h2>12. Spacing Utilities</h2>
+
+<div class="bg-info text-white m-3 p-3 rounded shadow">
+    Margin and Padding Example
+</div>
+
+<div class="bg-danger text-white mt-4 py-5 text-center rounded shadow">
+    Another Spacing Example
+</div>
+
+<!-- Exercise 13 -->
+
+<hr>
+
+<h2>13. Colors and Backgrounds</h2>
+
+<div class="bg-primary text-white p-3 mb-2 rounded">
+    Primary Background
+</div>
+
+<div class="bg-warning p-3 mb-2 rounded">
+    Warning Background
+</div>
+
+<div class="bg-success text-white p-3 mb-2 rounded">
+    Success Background
+</div>
+
+<div class="bg-dark bg-gradient text-white p-3 rounded">
+    Gradient Background
+</div>
+
+<!-- Exercise 14 -->
+
+<hr>
+
+<h2>14. Display and Visibility</h2>
+
+<div class="alert alert-success d-none d-md-block shadow">
+    Visible on Medium Screens
+</div>
+
+<div class="alert alert-info d-none d-lg-flex shadow">
+    Visible on Large Screens
+</div>
+
+<div class="bg-light border rounded p-3 d-none d-md-block">
+    Sidebar Visible on Tablet and Above
+</div>
+
+<!-- Exercise 15 -->
+
+<hr>
+
+<h2>15. Borders, Shadows, Rounded Corners</h2>
+
+<img src="images/profileimage.webp"
+     class="border border-primary border-3 rounded-circle mb-4 shadow"
+     alt="Border Image"
+     width="150"
+     height="150">
+
+<div class="card shadow-lg rounded-pill p-4 bg-primary text-white">
+    Shadow Card
+</div>
+
+<!-- Exercise 16 -->
+
+<hr>
+
+<h2>16. Positioning Utilities</h2>
+
+<div class="position-relative d-inline-block">
+
+    <img src="images/profileimage.webp"
+     class="rounded shadow"
+     alt="Position Image"
+     width="200">
+
+    <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">
+        5
+    </span>
+
+</div>
+
+<!-- Exercise 17 -->
+
+<hr>
+
+<h2>17. Bootstrap Icons</h2>
+
+<div class="mb-3">
+
+    <i class="bi bi-facebook fs-1 text-primary me-3"></i>
+
+    <i class="bi bi-instagram fs-1 text-danger me-3"></i>
+
+    <i class="bi bi-linkedin fs-1 text-info"></i>
+
+</div>
+
+<button class="btn btn-primary"
+onclick="alert('Home Clicked')">
+    <i class="bi bi-house-fill"></i>
+</button>
+
+<button class="btn btn-danger"
+onclick="alert('Delete Clicked')">
+    <i class="bi bi-trash-fill"></i>
+</button>
+
+<button class="btn btn-success"
+onclick="alert('Success Clicked')">
+    <i class="bi bi-check-circle-fill"></i>
+</button>
+
+<!-- Exercise 18 -->
+
+<hr>
+
+<h2>18. Bootstrap JavaScript Plugins</h2>
+
+<button type="button"
+        class="btn btn-primary mb-3"
+        data-bs-toggle="modal"
+        data-bs-target="#demoModal">
+    Open Modal
+</button>
+
+<div class="modal fade" id="demoModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-primary text-white">
+
+                <h5 class="modal-title">
+                    Bootstrap Modal
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+                This is a Bootstrap Modal Example.
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="accordion mt-4" id="accordionExample">
+
+    <div class="accordion-item">
+
+        <h2 class="accordion-header">
+
+            <button class="accordion-button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne">
+
+                Accordion Item
+
+            </button>
+
+        </h2>
+
+        <div id="collapseOne"
+             class="accordion-collapse collapse show"
+             data-bs-parent="#accordionExample">
+
+            <div class="accordion-body">
+                Accordion Content
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Exercise 19 -->
+
+<hr>
+
+<h2>19. Customization with Sass</h2>
+
+<div class="card">
+
+<div class="card-body">
+
+<h5 class="text-primary">
+Sass Installation Command
+</h5>
+
+<pre>
+npm install bootstrap sass
+</pre>
+
+<h5 class="text-success">
+_variables.scss
+</h5>
+
+<pre>
+$primary: #ff5722;
+
+$border-radius: 20px;
+</pre>
+
+<h5 class="text-danger">
+style.scss
+</h5>
+
+<pre>
+@import "variables";
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+</pre>
+
+<h5 class="text-warning">
+Compile Sass
+</h5>
+
+<pre>
+sass style.scss style.css
+</pre>
+
+</div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

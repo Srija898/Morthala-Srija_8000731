@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Community Event Portal</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- HOME -->
+<header id="home">
+    <h1>Community Event Portal</h1>
+    <p>Connecting people through local events</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul class="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#register">Register</a></li>
+    </ul>
+</nav>
+
+<!-- EVENTS -->
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="eventCard">
+        <h3>Music Night</h3>
+        <p>Enjoy live music with local bands.</p>
+    </div>
+
+    <div class="eventCard">
+        <h3>Food Festival</h3>
+        <p>Taste dishes from different cultures.</p>
+    </div>
+
+    <div class="eventCard">
+        <h3>Tech Meetup</h3>
+        <p>Learn latest technology trends.</p>
+    </div>
+</section>
+
+<!-- SCHEDULE -->
+<section>
+    <h2>Event Schedule</h2>
+
+    <table>
+        <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Location</th>
+        </tr>
+
+        <tr>
+            <td>Music Night</td>
+            <td>June 5</td>
+            <td>City Hall</td>
+        </tr>
+
+        <tr>
+            <td>Food Festival</td>
+            <td>June 10</td>
+            <td>Central Park</td>
+        </tr>
+
+        <tr>
+            <td>Tech Meetup</td>
+            <td>June 15</td>
+            <td>Innovation Hub</td>
+        </tr>
+    </table>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+    <h2>Community News</h2>
+    <p>
+        The local community center has announced new programs for students and families.
+        Volunteers are welcome to participate in upcoming clean-up drives and cultural events.
+        More workshops on technology, health, and education will be conducted.
+    </p>
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="formSection">
+    <h2>Register for Events</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone Number" required>
+
+        <input type="text" placeholder="City" required>
+        <input type="text" placeholder="Event Name" required>
+
+        <input type="date" required>
+
+        <select>
+            <option>Select Ticket Type</option>
+            <option>Free</option>
+            <option>Standard</option>
+            <option>VIP</option>
+        </select>
+
+        <textarea placeholder="Any special requests..." rows="4"></textarea>
+
+        <button class="cta-button" type="submit">Register Now</button>
+    </form>
+</section>
+
+</body>
+</html>

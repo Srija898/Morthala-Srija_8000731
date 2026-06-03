@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Community Event Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>Local Community Event Portal</h1>
+
+        <p>
+            Explore Events • Register • Enjoy
+        </p>
+
+    </header>
+
+    <!-- Controls -->
+
+    <section class="controls">
+
+        <select id="categoryFilter">
+
+            <option value="All">
+                All Categories
+            </option>
+
+            <option value="Music">
+                Music
+            </option>
+
+            <option value="Workshop">
+                Workshop
+            </option>
+
+            <option value="Sports">
+                Sports
+            </option>
+
+        </select>
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Events"
+        >
+
+    </section>
+
+    <!-- Loading -->
+
+    <div id="loading">
+        Loading Events...
+    </div>
+
+    <!-- Event Cards -->
+
+    <section id="eventContainer"></section>
+
+    <!-- Registration Form -->
+
+    <section
+        class="form-section"
+        id="registrationSection"
+    >
+
+        <div class="form-title">
+
+            <h2>Event Registration</h2>
+
+            <p>
+                Fill your details to join community events
+            </p>
+
+        </div>
+
+        <form id="registrationForm">
+
+            <!-- Row 1 -->
+
+            <div class="form-row">
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter Full Name"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter Email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- Row 2 -->
+
+            <div class="form-row">
+
+                <div class="input-box">
+
+                    <label>Age</label>
+
+                    <input
+                        type="number"
+                        name="age"
+                        placeholder="Enter Age"
+                        min="1"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Gender</label>
+
+                    <select name="gender">
+
+                        <option value="">
+                            Select Gender
+                        </option>
+
+                        <option value="Male">
+                            Male
+                        </option>
+
+                        <option value="Female">
+                            Female
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Row 3 -->
+
+            <div class="form-row">
+
+                <div class="input-box">
+
+                    <label>City</label>
+
+                    <input
+                        type="text"
+                        name="city"
+                        placeholder="Enter City"
+                    >
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Select Event</label>
+
+                    <select
+                        name="event"
+                        id="eventSelect"
+                    >
+
+                        <option value="Music Night">
+                            Music Night
+                        </option>
+
+                        <option value="Coding Workshop">
+                            Coding Workshop
+                        </option>
+
+                        <option value="Football Match">
+                            Football Match
+                        </option>
+
+                        <option value="Dance Festival">
+                            Dance Festival
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Message -->
+
+            <div class="input-box full-width">
+
+                <label>Additional Message</label>
+
+                <textarea
+                    rows="4"
+                    placeholder="Write your message..."
+                ></textarea>
+
+            </div>
+
+            <!-- Button -->
+
+            <button
+                type="submit"
+                id="registerBtn"
+                class="register-btn"
+            >
+
+                Register Now
+
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact-section">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-box">
+
+                <h3>Email</h3>
+
+                <p>
+                    communityevents@gmail.com
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
